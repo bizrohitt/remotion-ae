@@ -1,0 +1,25 @@
+{
+  "name": "mc-project",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Motion Canvas render host. Scene files are generated into src/scenes/generated/ by the Next.js scene compiler.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/project.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "dependencies": {
+    "@motion-canvas/core": "^3.17.2",
+    "@motion-canvas/2d": "^3.17.2",
+    "@motion-canvas/ffmpeg": "^3.17.2"
+  },
+  "devDependencies": {
+    "@motion-canvas/ui": "^3.17.2",
+    "@motion-canvas/vite-plugin": "^3.17.2",
+    "@preact/preset-vite": "^2.8.2",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.4"
+  }
+}

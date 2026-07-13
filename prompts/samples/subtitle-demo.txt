@@ -1,0 +1,6 @@
+Create a subtitle-style animation with word-by-word highlighting.
+Text: "This is an animated subtitle demo with word highlighting."
+Each word pops as it appears.
+Dark background (#111), white text.
+Duration: 6 seconds at 30fps.
+Use the word-highlight template.

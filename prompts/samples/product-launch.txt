@@ -1,0 +1,6 @@
+Create a cinematic intro for a product launch.
+Start with a dark background, zoom in the text "Introducing"
+then fade to the main title "Product Name 2024" with a subtitle "The Future is Here".
+Use elegant fade and zoom transitions.
+Duration: 6 seconds at 30fps.
+Use the cinematic-intro template.

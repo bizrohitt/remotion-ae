@@ -1,0 +1,4 @@
+Create a cinematic YouTube intro with fade and zoom animations.
+Show the text "Welcome to My Channel" in bold white font, centered.
+Use a dark blue background (#1a1a2e).
+Duration: 5 seconds at 30fps.

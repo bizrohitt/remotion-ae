@@ -1,0 +1,5 @@
+Create an emoji reaction scene with a large fire emoji that bounces in,
+then text "Great Job!" fades in below it.
+Bright orange background (#ff6b35).
+Duration: 4 seconds at 30fps.
+Use the emoji-reaction and bounce templates.

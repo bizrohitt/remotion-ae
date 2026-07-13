@@ -1,0 +1,6 @@
+Create a YouTube outro sequence.
+Show "Thanks for Watching!" with a fade-in animation,
+then a smaller subtitle "Like & Subscribe" slides up from below.
+Dark background (#0a0a0a).
+Duration: 5 seconds at 30fps.
+Use the outro template.

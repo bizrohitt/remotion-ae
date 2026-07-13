@@ -1,0 +1,5 @@
+Make kinetic typography for the phrase "Build Amazing Things".
+Each word appears one by one with a slide-up animation.
+Large bold text (font size 96), white color, dark background.
+Duration: 8 seconds at 30fps.
+Use the kinetic-typography template.

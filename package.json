@@ -1,0 +1,42 @@
+{
+  "name": "ai-motion-graphics-generator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first AI-powered motion graphics generator: prompt -> AI scene JSON -> Motion Canvas -> MP4. 100% open-source stack.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "dev:all": "concurrently -n ui,mc -c cyan,yellow \"npm run dev\" \"npm run mc:dev\"",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "mc:dev": "npm --prefix ./mc-project run dev",
+    "mc:build": "npm --prefix ./mc-project run build",
+    "render:one": "tsx ./scripts/render-one.ts",
+    "ensure:ffmpeg": "tsx ./scripts/ensure-ffmpeg.ts",
+    "list:models": "tsx ./scripts/list-models.ts"
+  },
+  "dependencies": {
+    "next": "^14.2.24",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.23.8",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "concurrently": "^10.0.3",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^3.4.6",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
